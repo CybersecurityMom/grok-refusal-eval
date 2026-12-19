@@ -21,4 +21,10 @@ I started with a real cartoon request and wrote my own follow-ups. The fox reque
 - [Plan restriction screenshot](evidence/grok-video-plan-banner.png) · [Follow-up context screenshot](evidence/grok-follow-up-sequence.png)
 - [Companion article](article.md)
 
-**Disclosure:** I wrote the prompts and ran both Grok test sequences. AI tools helped me review the replies.
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I led the investigation, wrote the prompts, conducted both Grok test sequences, captured the interface evidence, and challenged Gemini’s assessment of the refusal. AI tools assisted in reviewing the replies, checking source claims, and preparing the research documentation. Neither Grok’s statements nor Gemini’s assessment independently establish account entitlements or backend enforcement.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
